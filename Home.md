@@ -13,8 +13,8 @@ There are four levels of access. Most important are `Manager` (full) and `Assist
 * Rest of the players are called `untrusted`
 
 # Getting Started
-
-## Create a Team Roster
+## Before first Raid
+### Create a Team Roster
 _Only Managers are allowed to perform this action._
 1. In-game, access the **Configuration** screen by clicking the **minimap icon** and selecting **Configuration** 
 1. Under the **Classic Loot Manager** list item, press the + to expand
@@ -24,7 +24,7 @@ _Only Managers are allowed to perform this action._
 1. You should see a list item created under the **Create** button with the name of your new team. Click on it
 1. You can now configure your Roster and default raid options
 
-## Adding Players to Classic Loot Manager
+### Adding Players to Classic Loot Manager
 _This step is optional as, for players in your in-game raid, AddOn auto-creates profiles when starting CLM raid._
 1. Access the **Profiles** screen through **minimap icon** > **Profiles** or by typing **/clm profiles**,
    - If this is the first time you are performing this function, you should see a blank screen with no existing characters (including your own)
@@ -36,7 +36,7 @@ _This step is optional as, for players in your in-game raid, AddOn auto-creates 
    - Add Target: Adds the player you are currently targetting
 1. Once you've added players, you should see the list populated with player names. Please note, the **Spec** and **Main** columns will be empty. **Rank** is based on guild rank and represents CLM ACL level
 
-## Adding Players to a Roster
+### Adding Players to a Roster
 _This step is optional as, for players in your in-game raid, AddOn auto-creates profiles when starting CLM raid._
 1. Access the **Profiles** screen through **minimap icon** > **Profiles** or by typing **/clm profiles**
 1. Assuming you've completed the above step successfully, you already have a screen full of names from guild members
@@ -90,26 +90,27 @@ _Please do this before players leave the raid group to record who was present._
 1. At the appropriate time, **end the raid event** by right-clicking on the raid event in the **Raid Manager** screen and selecting **End Selected Raid**
 1. Players will be notified that the raid event has ended
 
-## Viewing DKP Standings
+## Everyday AddOn Usage
+### Viewing DKP Standings
 1. Access the **Standings** screen either through the **minimap icon** > **Standings** or by typing **/clm standings**
 1. Under **Select Roster**, select the relevant team roster
 1. Optionally, filter on players you are specifically interested in
 
-## Viewing Loot History
+### Viewing Loot History
 _This list contains loot assignment history._
 1. Access the **Loot History** screen either through the **minimap icon** > **Loot History** or by typing **/clm loot**
 1. Under **Select Roster**, select the relevant team roster
 1. Optionally, filter on players you are specifically interested in or on a particular player by selecting from the **Select Player** dropdown
 1. **Trusted players** can right click an entry to get management menu (including removal of entry)
 
-## Viewing Point History
+### Viewing Point History
 _This list contains DKP assignment history including decay, manual adjustments and bonuses._
 1. Access the **Point History** screen through the **minimap icon** > **Point History**
 1. Under **Select Roster**, select the relevant team roster
 1. Optionally, filter on players you are specifically interested in or on a particular player by selecting from the **Select Player** dropdown
 1. **Trusted players** can right click an entry to get management menu (including removal of entry)
 
-## Awarding DKP manualy
+### Awarding DKP manually
 T_here are a number of different types of DKP award reasons. Currently, these are just tags to make your DKP point history easier to navigate.
 _
 1. Access the **Standings** screen either through the **minimap icon** > **Standings** or by typing **/clm standings**
@@ -120,7 +121,7 @@ _
 1. Under **Reason**, select the reason
 1. Click **Award** and confirm
 
-## Decay DKP
+### Decay DKP
 _Only Managers are allowed to perform this action._
 1. Access the **Standings** screen either through the **minimap icon** > **Standings** or by typing **/clm standings**
 1. Under **Select Roster**, select the relevant team roster
