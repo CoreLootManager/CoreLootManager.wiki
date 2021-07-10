@@ -32,3 +32,5 @@ Credits
     * Athica#1115
     * Zh0rax#1454
     * Taid#6592
+    * [Sah-kage](https://github.com/Sah-kage)
+    * [Mattey](https://github.com/mattym00cow)
