@@ -1,17 +1,3 @@
-# Introductory
-## Profiles and Rosters
-Each player/character needs to have his profile created within the AddOn (once). Rosters are the central element of the addon. They can represent different teams or phases of the game. Each of them has a separate Player, point standings and configuration pool.
-
-## Raid Management and Auctioning
-For auctioning and awarding items to work, a trusted player needs to create and start a raid first. It's advised that the auctioneer is a Raid Assist and Master Looter or Raid Leader. Initializing raid enables auto-handling of features like auto-point award for bonuses (On-Time, Interval, End of Raid, Boss kill).
-
-## ACL (Access Control List)
-There are four levels of access. Most important are `Manager` (full) and `Assistant` (limited).
-* `Manager` is a player with guild rank allowing **writing officer notes**
-* `Assistant` is a player with guild rank allowing **reading officer notes**
-* `Guild Master` always has full rights
-* Rest of the players are called `untrusted`
-
 # Getting Started
 ## Before first Raid
 ### Create a Team Roster
