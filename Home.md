@@ -11,15 +11,15 @@ It's designed to supersede old WoW Classic DKP AddOns and their derivatives and 
 
 Features
 =====
-* Multi-level Access Control: Smart permission system for configuring teams and awarding loot
-* Multiple Supported DKP Modes: DKP, EPGP, ROLL, SK, Zero-Sum
-* Highly Customizable Auctions: Closed or Vickrey with per-slot or per-item values (static, or range based - mix/max)
-* Multi-Team Support: Configure multiple rosters with entirely different configurations
-* Fully Dynamic History: View any DKP assignment from the past with support for deleting a value, and recalculation on the fly
-* Auto-Snipe Protect: Never again will someone outbid you at the last second with an auto-increment on auction time when a player bids
-* Automated DKP Awards: DKP awarded dynamically based on event detection in-game
-* Support for Command Based Functions: Want to type or macro your DKP? You can do it
-* And many more...
+* **Multi-level Access Control**: Smart permission system for configuring teams and awarding loot
+* **Multiple Supported DKP Modes**: DKP, EPGP, ROLL, SK, Zero-Sum
+* **Highly Customizable Auctions**: Closed or Vickrey with per-slot or per-item values (static, or range based - mix/max)
+* **Multi-Team Support**: Configure multiple rosters with entirely different configurations
+* **Fully Dynamic History**: View any DKP assignment from the past with support for deleting a value, and recalculation on the fly
+* **Auto-Snipe Protect**: Never again will someone outbid you at the last second with an auto-increment on auction time when a player bids
+* **Automated DKP Awards**: DKP awarded dynamically based on event detection in-game
+* **Support for Command Based Functions**: Want to type or macro your DKP? You can do it
+* And much much more...
 
 Donating
 =======
