@@ -11,19 +11,91 @@ It's designed to supersede old WoW Classic DKP AddOns and their derivatives and 
 
 Features
 =====
-* **Multi-level Access Control**: Smart permission system for configuring teams and awarding loot
-* **Multiple Supported DKP Modes**: DKP, EPGP, ROLL, SK, Zero-Sum
-* **Highly Customizable Auctions**: Closed or Vickrey with per-slot or per-item values (static, or range based - mix/max)
-* **Multi-Team Support**: Configure multiple rosters with entirely different configurations
-* **Fully Dynamic History**: View any DKP assignment from the past with support for deleting a value, and recalculation on the fly
-* **Auto-Snipe Protect**: Never again will someone outbid you at the last second with an auto-increment on auction time when a player bids
-* **Automated DKP Awards**: DKP awarded dynamically based on event detection in-game
-* **Support for Command Based Functions**: Want to type or macro your DKP? You can do it
-* And much much more...
+### Mulit-level Access Control
+* Managers can control every aspect of the AddOn.
+* Assistants can award loot and DKP but can't control roster 
+settings.
+
+### Auto-magical synchronisation
+
+### DKP point system
+* Fine-grained configurable awarding and decaying
+* Configurable weekly and hard point caps
+* Zero-Sum Bank mode + inflation
+
+### Multiple auction modes
+* Open auction with configurable minimum bid increment and announcements
+* Closed and Vickrey bid systems
+* Configurable per-slot min and max item values
+* Configurable per-item min and max item values
+* Static (constant) and Ascending item value systems for bidding
+
+### Multiple roster (teams) support
+
+### Alt-main linking
+
+### History tracking and management
+* Fine grained point history
+* Item awards with all related information (when, who, how much)
+
+### Extensive Auctioning system
+#### Auctioning
+* Configurable Anti-Snipe protection
+* Auction from corpse or bag (with alt-click)
+* Simple item awarding
+* Award item without auction through slash command
+#### Bidding
+* Value increments (open bid mode only)
+* Alerts and notifications
+
+### Automated DKP awards
+* All options are configurable
+* On-time bonus - awarded when starting raid
+* Raid completion bonus - awarded when ending raid
+* Interval bonus - awarded every interval minutes
+* Boss kill bonus - configurable per boss and through global value
+
+### Multiple simultaneous Raids maangement
+* Raid management and auto-creating profiles and filling roster when initializing raid
+* Multi-level logging for better issue handling
+
+### Chat commands
+* Send `!dkp` and `!bid` Whisper or Raid commands for bidding without using addon
+* Out of guild bidding using commands or CLM
+
+### Utilities
+* Auto-posting loot to raid channel
+* Player spec tracking
+* Auditing internal events
+* WoW DKP Discord Bot integration
 
 Donating
 =======
-TBD
+**Classic Loot Manager** is an initiative that was started as a hobby project to address pain points of other DKP AddOns.
+
+**Lantis** is the initiative leader, coder of most functionalites and GUIs.  
+**Samm** created the ledger and sync library which CLM utilises for efficient communication. Both of us are playing on Mirage Raceway - Alliance - European PvE server.  
+**Peleccotur** from Mograine - Alliance helped reviewing and discussing the code since the beginning.  
+There was also a lot of invaluable help from other users to keep the community evolving which we are grateful for.
+
+Over 1000 hours have been put into creating Classic Loot Manager. This allowed making it the most robust, extensive and flexible AddOn while keeping it OpenSource. This also means that time was not productively spent ingame or farming. And Raiding costs alot of gold, thus we wanted to say: feel free to donate ingame gold to us as a thank you or a way to help developing the AddOn even more.
+We agreed that there should not be any real money donations. If you want to donate it anyway, please give it to your local charity!
+### Information
+* Lantis' character is [Annalina](https://classic.warcraftlogs.com/character/eu/mirage-raceway/annalina)
+* Samm's character is [Sameon](https://classic.warcraftlogs.com/character/eu/mirage-raceway/sameon)
+* Peleccotur's character is [Pelecur](https://classic.warcraftlogs.com/character/eu/mograine/pelecur)
+* Please limit mail donations to 500 gold
+* If you wish to donate bigger amount, e.g. from a guild, please let us know so we can arrange a meeting and thank you in person
+### Blizzard policy
+* AddOn ingame gold donations are allowedby EULA
+* AddOns are not allowed to advertise or provide any means of donation ingame
+### Other ways of helping
+* If you wish to donate real money, please help your local charity
+* Be helpful to other users on discord
+* You can always participate in feature discussions and proposals
+* We're always looking for more people to help coding or creating new GUI
+
+Thank you all for your support!
 
 Credits
 =======
