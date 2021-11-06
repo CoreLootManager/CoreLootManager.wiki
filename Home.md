@@ -64,6 +64,7 @@ settings.
 * Out of guild bidding using commands or CLM
 
 ### Utilities
+* Loot queue for fast looting and auctioning
 * Auto-posting loot to raid channel
 * Player spec tracking
 * Auditing internal events
