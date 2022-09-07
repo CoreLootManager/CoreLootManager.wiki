@@ -6,17 +6,18 @@
 
 About
 =====
-Classic Loot Manager is intended to be a robust Loot Tracking and awarding tool for guilds. 
+Classic Loot Manager (CLM) is intended to be a robust loot tracking and awarding tool for guilds. 
 It's designed to supersede old WoW Classic DKP AddOns and their derivatives and solves its biggest pain points by focusing on optimal communication and storage. CLM implements Event Sourcing and MVC programming models to achieve those targets. All data is synchronised automatically.
 
 Features
 =====
-### Mulit-level Access Control
+### Multi-level Access Control
 * Managers can control every aspect of the AddOn.
 * Assistants can award loot and DKP but can't control roster 
 settings.
 
 ### Auto-magical synchronisation
+* No broadcasting required
 
 ### DKP point system
 * Fine-grained configurable awarding and decaying
@@ -35,15 +36,14 @@ settings.
 ### Alt-main linking
 
 ### History tracking and management
-* Fine grained point history
+* Fine grained point and loot history
 * Item awards with all related information (when, who, how much)
 
 ### Extensive Auctioning system
 #### Auctioning
 * Configurable Anti-Snipe protection
-* Auction from corpse or bag (with alt-click)
-* Simple item awarding
-* Award item without auction through slash command
+* Auction from corpse or bag
+* Simple item awarding with or without auction
 #### Bidding
 * Value increments (open bid mode only)
 * Alerts and notifications
@@ -55,7 +55,7 @@ settings.
 * Interval bonus - awarded every interval minutes
 * Boss kill bonus - configurable per boss and through global value
 
-### Multiple simultaneous Raids maangement
+### Multiple simultaneous Raids management
 * Raid management and auto-creating profiles and filling roster when initializing raid
 * Multi-level logging for better issue handling
 
@@ -84,12 +84,12 @@ Donating
 =======
 **Classic Loot Manager** is an initiative that was started as a hobby project to address pain points of other DKP AddOns.
 
-**Lantis** is the initiative leader, coder of most functionalites and GUIs.  
+**Lantis** is the initiative leader, coder of most functionalities and GUIs.  
 **Samm** created the ledger and sync library which CLM utilises for efficient communication. Both of us are playing on Mirage Raceway - Alliance - European PvE server.  
 **Peleccotur** from Mograine - Alliance helped reviewing and discussing the code since the beginning.  
 There was also a lot of invaluable help from other users to keep the community evolving which we are grateful for.
 
-Over 1000 hours have been put into creating Classic Loot Manager. This allowed making it the most robust, extensive and flexible AddOn while keeping it OpenSource. This also means that time was not productively spent ingame or farming. And Raiding costs alot of gold, thus we wanted to say: feel free to donate ingame gold to us as a thank you or a way to help developing the AddOn even more.
+Over 1000 hours have been put into creating Classic Loot Manager. This allowed making it the most robust, extensive and flexible AddOn while keeping it OpenSource. This also means that time was not productively spent in-game or farming. And Raiding costs a lot of gold, thus we wanted to say: feel free to donate in-game gold to us as a thank you or a way to help developing the AddOn even more.
 We agreed that there should not be any real money donations. If you want to donate it anyway, please give it to your local charity!
 ### Information
 * Lantis' character is [Annalina](https://classic.warcraftlogs.com/character/eu/mirage-raceway/annalina)
@@ -98,8 +98,8 @@ We agreed that there should not be any real money donations. If you want to dona
 * Please limit mail donations to 500 gold
 * If you wish to donate bigger amount, e.g. from a guild, please let us know so we can arrange a meeting and thank you in person
 ### Blizzard policy
-* AddOn ingame gold donations are allowedby EULA
-* AddOns are not allowed to advertise or provide any means of donation ingame
+* In-game gold donations are allowed by EULA
+* AddOns are not allowed to advertise or provide any means of donation in-game
 ### Other ways of helping
 * If you wish to donate real money, please help your local charity
 * Be helpful to other users on discord
@@ -120,7 +120,7 @@ Credits
   - Features co-development
     * [Peleccotur](https://github.com/Peleccotur)
 
-  - Discord and ingame icons
+  - Discord and in-game icons
     * Vergil#1234
 
   - Consultations and inputs
