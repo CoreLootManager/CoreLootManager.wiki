@@ -95,6 +95,7 @@ If you make a set of changes, you can either choose to apply them or discard the
 * Player spec tracking
 * Auditing internal events
 * WoW DKP Discord Bot integration
+* [Gargul integration](https://github.com/papa-smurf/Gargul) for easy TMB-input
 
 Donating
 =======
@@ -105,14 +106,15 @@ Donating
 **Peleccotur** from Mograine - Alliance helped reviewing and discussing the code since the beginning.  
 There was also a lot of invaluable help from other users to keep the community evolving which we are grateful for.
 
-Over 1000 hours have been put into creating Classic Loot Manager. This allowed making it the most robust, extensive and flexible AddOn while keeping it OpenSource. This also means that time was not productively spent in-game or farming. And Raiding costs a lot of gold, thus we wanted to say: feel free to donate in-game gold to us as a thank you or a way to help developing the AddOn even more.
-We agreed that there should not be any real money donations. If you want to donate it anyway, please give it to your local charity!
+Over 1200 hours have been put into creating Classic Loot Manager. This allowed making it the most robust, extensive and flexible AddOn while keeping it OpenSource.
+If you wish to support us and continuous development of CLM feel free to donate to us either ingame gold or become a [patron](https://patreon.com/classiclootmanager).
+
 ### Information
 * Lantis' character is [Annalina](https://classic.warcraftlogs.com/character/eu/mirage-raceway/annalina)
 * Samm's character is [Sameon](https://classic.warcraftlogs.com/character/eu/mirage-raceway/sameon)
 * Peleccotur's character is [Pelecur](https://classic.warcraftlogs.com/character/eu/mograine/pelecur)
-* Please limit mail donations to 500 gold
 * If you wish to donate bigger amount, e.g. from a guild, please let us know so we can arrange a meeting and thank you in person
+
 ### Blizzard policy
 * In-game gold donations are allowed by EULA
 * AddOns are not allowed to advertise or provide any means of donation in-game
