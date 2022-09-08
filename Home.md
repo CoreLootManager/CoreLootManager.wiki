@@ -6,8 +6,11 @@
 
 About
 =====
-Classic Loot Manager (CLM) is intended to be a robust loot tracking and awarding tool for guilds. 
-It's designed to supersede old WoW Classic DKP AddOns and their derivatives and solves its biggest pain points by focusing on optimal communication and storage. CLM implements Event Sourcing and MVC programming models to achieve those targets. All data is synchronised automatically.
+Classic Loot Manager is a robust Loot Tracking and awarding tool for guilds. It's designed to superseed old WoW Classic DKP and EPGP AddOns and it's derivatives and solves it's biggest painpoints by focusing on optimial communication and storage. CLM implements Event Sourcing and MVC programming models to achieve those targets. All data is synchronised automatically.
+
+Point Systems
+=====
+Classic Loot Manager currently supports **DKP** and **EPGP**. There are also mechanisms for utilizing DKP as **SK** which you can run at the same time!
 
 Features
 =====
@@ -19,10 +22,23 @@ settings.
 ### Auto-magical synchronisation
 * No broadcasting required
 
+### Multiple roster (teams) support
+With CLM unconquered scalability, you can run multiple DKP, EPGP and SK systems in your guild, even at the same time!
+
 ### DKP point system
 * Fine-grained configurable awarding and decaying
 * Configurable weekly and hard point caps
 * Zero-Sum Bank mode + inflation
+* Taxation options
+
+### EPGP point system
+* All the goodies from DKP and also:
+* Minimum GP configuration
+
+### Profile locking
+If you want to block some players from receiving points or being charged for items just lock their profile!
+
+### Alt-main linking
 
 ### Multiple auction modes
 * Open auction with configurable minimum bid increment and announcements
@@ -30,10 +46,10 @@ settings.
 * Configurable per-slot min and max item values
 * Configurable per-item min and max item values
 * Static (constant) and Ascending item value systems for bidding
+* Tiered bid system, extending min and max values to up to 5 tiers
 
-### Multiple roster (teams) support
-
-### Alt-main linking
+### Named buttons for bidding
+You can now use named buttons instead of numbers for ease of implementing various loot systems while still keeping the value-based functionalities.
 
 ### History tracking and management
 * Fine grained point and loot history
@@ -48,7 +64,7 @@ settings.
 * Value increments (open bid mode only)
 * Alerts and notifications
 
-### Automated DKP awards
+### Automated DKP/EP awards
 * All options are configurable
 * On-time bonus - awarded when starting raid
 * Raid completion bonus - awarded when ending raid
