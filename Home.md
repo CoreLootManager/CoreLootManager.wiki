@@ -6,11 +6,28 @@
 
 About
 =====
-Classic Loot Manager is a robust Loot Tracking and awarding tool for guilds. It's designed to superseed old WoW Classic DKP and EPGP AddOns and it's derivatives and solves it's biggest painpoints by focusing on optimial communication and storage. CLM implements Event Sourcing and MVC programming models to achieve those targets. All data is synchronised automatically.
+Classic Loot Manager (CLM) is a robust Loot Tracking and awarding tool for guilds. CLM is designed to supersede old WoW Classic DKP and EPGP AddOns and their derivatives and solves the biggest pain points by focusing on optimal communication and storage. CLM implements Event Sourcing and MVC programming models to achieve those targets. All data is synchronised automatically.
 
 Point Systems
 =====
 Classic Loot Manager currently supports **DKP** and **EPGP**. There are also mechanisms for utilizing DKP as **SK** which you can run at the same time!
+
+New in v2.0.0
+=====
+### Simplified User Interface
+* Combined Standings, History, Raids, and Profiles into a single window
+* Intuitive selection, better filtering, and search
+* Profile locking to prevent any changes
+* Visibility and QOL changes
+* Configurable keybinds
+
+### Auction and Bidding UI Overhaul
+* Player role highlighted during auction
+* Compact bidding window with MS/OS support
+* OS display in auction window
+
+### EPGP Support
+* Run multiple DKP/EPGP raids and rosters at the same time
 
 Features
 =====
