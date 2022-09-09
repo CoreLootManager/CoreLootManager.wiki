@@ -14,6 +14,11 @@ Classic Loot Manager currently supports **DKP** and **EPGP**. There are also mec
 
 New in v2.0.0
 =====
+### Wrath of the Lich King
+* Support for Death Knights
+* New bosses and difficulties
+* Dual spec support
+
 ### Simplified User Interface
 * Combined Standings, History, Raids, and Profiles into a single window
 * Intuitive selection, better filtering, and search
