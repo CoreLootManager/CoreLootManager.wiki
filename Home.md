@@ -97,10 +97,6 @@ You can now use named buttons instead of numbers for ease of implementing variou
 * Raid management and auto-creating profiles and filling roster when initializing raid
 * Multi-level logging for better issue handling
 
-### Chat commands
-* Send `!dkp` and `!bid` Whisper or Raid commands for bidding without using addon
-* Out of guild bidding using commands or CLM
-
 ### Time travel mode
 Have you ever awarded some DKP only a few days later, to realise it was in error? The thought of fixing it is such a hassle since you did a bunch of other stuff since then (eg, decay) and instead of the audit table looking clean now, it's full of manual corrections? Then this feature is for you!  
 With **Time Travel** mode, you can now jump back to a point in time in your audit log and add/remove entries to make corrections / additions in certain point in time! Simply activate time travel through audit GUI and make your changes. They are applied instantly.  
